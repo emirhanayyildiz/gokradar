@@ -1,12 +1,14 @@
-# GökRadar — Website Discovery & SEO Files
+# GökRadar — Website Discovery & SEO Resources
 
-Repository for the public-facing SEO and crawler-discovery files associated with the GökRadar website.
+Repository for the technical SEO and crawler-discovery resources associated with the GökRadar website.
+
+**Live website:** [https://gokradar.vercel.app](https://gokradar.vercel.app)
 
 ## Repository contents
 
 | Path | Purpose |
 |---|---|
-| `CNAME` | Custom domain configuration for GitHub Pages |
+| `CNAME` | Custom domain configuration |
 | `gokradar-seo-dosyalari/robots.txt` | Crawler access rules |
 | `gokradar-seo-dosyalari/sitemap.xml` | Sitemap for search-engine discovery |
 | `gokradar-seo-dosyalari/llms.txt` | Concise website context for AI assistants |
@@ -14,16 +16,10 @@ Repository for the public-facing SEO and crawler-discovery files associated with
 
 ## Purpose
 
-The repository is focused on website discoverability and machine-readable site information. It contains SEO support files rather than the source code for the GökRadar website itself.
-
-## Usage
+This repository maintains machine-readable website information and technical discovery files. It contains SEO support resources rather than the full GökRadar website application or backend.
 
 Keep the sitemap and AI-readable context files synchronized with the live website when its pages or public information change. Review crawler rules before changing `robots.txt`.
 
-## Scope
-
-This repository documents and maintains the listed discovery files. It does not claim to contain the full website application or its backend.
-
 ## License
 
-No license file was found in this repository. Unless a license is added, reuse permissions should not be assumed.
+The repository contents are released under the MIT License. See [LICENSE](LICENSE).
