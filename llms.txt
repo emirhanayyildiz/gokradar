@@ -1,6 +1,6 @@
 # GökRadar
 
-> GökRadar, Türkiye merkezli profesyonel bir web ajansıdır. Kurumsal web siteleri, kişisel & portfolyo siteleri, hızlı ve SEO uyumlu altyapılar ile özel web çözümleri geliştirir. Tasarımdan yayına tek ekip; 50+ tamamlanan proje, 95+ performans skoru, %100 mobil uyumlu tasarım ve 48 saat içinde ilk tasarım sunumu.
+> GökRadar, Türkiye merkezli bir web tasarım ve geliştirme hizmetidir. Kurumsal web siteleri, kişisel & portfolyo siteleri, SEO odaklı altyapılar ve özel web çözümleri geliştirir. Sitede paylaşılan proje sayısı, performans ve teslim süresi metrikleri şirket beyanıdır; bağımsız doğrulama olarak sunulmamalıdır.
 
 GökRadar yalnızca web hizmetleri sunar: kurumsal web tasarımı, portfolyo siteleri, performans/SEO optimizasyonu, web uygulamaları, yönetim panelleri ve form/entegrasyon çözümleri. Mobil uygulama, marka logosu veya basılı tasarım hizmeti verilmez.
 
@@ -8,7 +8,7 @@ GökRadar yalnızca web hizmetleri sunar: kurumsal web tasarımı, portfolyo sit
 
 - [Kurumsal Web Tasarım](https://xn--gkradar-90a.com.tr/#hizmetler): Marka kimliğini yansıtan, güven veren ve dönüşüm odaklı kurumsal web siteleri. Çok dilli yapı, referans vitrinleri ve yönetim panelleri dahil.
 - [Kişisel & Portfolyo Siteleri](https://xn--gkradar-90a.com.tr/#hizmetler): İşini ve referanslarını öne çıkaran şık portfolyo siteleri.
-- [Hızlı & SEO Uyumlu Altyapı](https://xn--gkradar-90a.com.tr/#hizmetler): 95+ performans skoru, arama motorlarına uygun yapı ve saniyeler içinde açılan sayfalar.
+- [Hızlı & SEO Uyumlu Altyapı](https://xn--gkradar-90a.com.tr/#hizmetler): Performans ölçümü, teknik SEO ve arama motorlarına uygun yapı.
 - [Özel Web Çözümleri](https://xn--gkradar-90a.com.tr/#hizmetler): Form, panel, entegrasyon ve özel ihtiyaçlarınıza yönelik uçtan uca geliştirme — fikirden yayına.
 
 ## Seçili Projeler
