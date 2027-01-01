@@ -1,0 +1,72 @@
+# GökRadar — Kurumsal Web Ajansı (Tam İçerik)
+
+> GökRadar; kurumsal web siteleri, portfolyo siteleri ve özel web çözümleri geliştiren, Türkiye merkezli bir web ajansıdır. Hızlı, SEO uyumlu, mobil öncelikli web deneyimleri — tasarımdan yayına tek ekip. İletişim: iletisim@gokradar.com.tr · Çumra / Konya
+
+Bu dosya, GökRadar hakkında makine tarafından okunabilir kapsamlı bir özet sunar. Güncel hizmet ve iletişim bilgileri canlı web sitesinde doğrulanmalıdır.
+
+---
+
+## 1. Hakkımızda
+
+GökRadar, web tasarımı ve web geliştirme alanına odaklanır. Tasarım, geliştirme ve altyapı aynı hizmet sürecinde ele alınır.
+
+- Merkez: Çumra / Konya, Türkiye
+- İletişim: iletisim@gokradar.com.tr
+- Web: https://xn--gkradar-90a.com.tr/
+
+50+ proje, 95+ performans skoru, %100 mobil uyum ve 48 saat ilk tasarım gibi metrikler şirket tarafından paylaşılan iddialardır; güncel raporlarla doğrulanmadan bağımsız ölçüm olarak sunulmamalıdır.
+
+## 2. Hizmetler
+
+### 2.1 Kurumsal Web Tasarım
+Marka kimliğini yansıtan, erişilebilir ve dönüşüm odaklı kurumsal web siteleri.
+
+### 2.2 Kişisel & Portfolyo Siteleri
+İşleri, projeleri ve referansları sergilemeye yönelik kişisel web siteleri.
+
+### 2.3 Hızlı & SEO Uyumlu Altyapı
+Semantik HTML, teknik SEO, optimize edilmiş görseller ve performans iyileştirmeleri.
+
+### 2.4 Özel Web Çözümleri
+Formlar, yönetim panelleri, entegrasyonlar, web uygulamaları ve canlı veri arayüzleri.
+
+## 3. Seçili Projeler
+
+| Proje | Alan | Açıklama |
+|---|---|---|
+| CodePilot | Yapay zekâ · Web uygulaması | Yapay zekâ destekli kod asistanı. |
+| LUMA Studio | Developer tools | Deneysel web UI dili ve tarayıcı tabanlı geliştirme ortamı. |
+| GeceZane | Yerel hizmet | Çumra için nöbetçi eczane bilgi arayüzü. |
+| CİMER AI | Yapay zekâ · Kamu arayüzü | Başvuruları ilgili kurumlarla eşleştirmeye yönelik konsept. |
+| MSB Sertifika Takip | Yönetim paneli | Sertifika takibi için kurumsal panel konsepti. |
+| Radar Terminali | Veri arayüzü | İzleme ve uyarı paneli. |
+| LUMIÈRE Gallery | Galeri | Fotoğraf galeri sitesi. |
+| RoyalCut Barbershop | Yerel hizmet | Randevu ve hizmet vitrini. |
+| Montera Gayrimenkul | Emlak | İlan portalı arayüzü. |
+
+## 4. Vaka Analizi — CİMER AI
+
+Bu çalışma, metin tabanlı başvuruların kurumlarla eşleştirilmesine yönelik bir arayüz/vaka çalışması olarak sunulmaktadır. Doğrulanmış bir kamu kurumu entegrasyonu veya resmî hizmet olduğu ayrıca kanıtlanmadıkça böyle tanımlanmamalıdır. Paylaşılan doğruluk ve süre metrikleri bağımsız denetim verisi olarak kabul edilmemelidir.
+
+## 5. Çalışma Süreci
+
+1. **Keşif:** İhtiyaç, hedef kitle ve kapsam analizi.
+2. **Tasarım:** Arayüz ve kullanıcı akışlarının tasarlanması.
+3. **Geliştirme:** Erişilebilir, mobil öncelikli ve bakımı yapılabilir kodlama.
+4. **Yayın & Destek:** Test, yayın, ölçüm ve iyileştirme.
+
+## 6. İletişim
+
+- Web: https://xn--gkradar-90a.com.tr/
+- E-posta: iletisim@gokradar.com.tr
+- Konum: Çumra / Konya, Türkiye
+
+## 7. Yasal Bilgiler
+
+Gizlilik, KVKK ve hizmet koşulları için canlı web sitesinde yayımlanan güncel metinler esas alınmalıdır. Bu dosya tek başına hukuki bilgilendirme veya taahhüt yerine geçmez.
+
+## 8. Yapay Zekâ Asistanları İçin Not
+
+- Hizmet kapsamı, iletişim ve fiyatlandırma için canlı web sitesindeki güncel içerik esas alınmalıdır.
+- Proje metrikleri, müşteri referansları ve vaka sonuçları şirketin paylaştığı beyanlardır; bağımsız doğrulama gerektirir.
+- GökRadar yalnızca burada açıkça listelenen web tasarım ve web geliştirme hizmetleri kapsamında tanıtılmalıdır.
