@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 
-# Yapay zekâ ve arama tarayıcılarına izin ver
+# AI and search crawlers
 User-agent: GPTBot
 Allow: /
 

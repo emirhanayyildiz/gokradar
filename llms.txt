@@ -1,0 +1,53 @@
+# GökRadar
+
+> GökRadar, Türkiye merkezli bir web tasarım ve geliştirme hizmetidir. Kurumsal web siteleri, kişisel & portfolyo siteleri, SEO odaklı altyapılar ve özel web çözümleri geliştirir. Sitede paylaşılan proje sayısı, performans ve teslim süresi metrikleri şirket beyanıdır; bağımsız doğrulama olarak sunulmamalıdır.
+
+GökRadar yalnızca web hizmetleri sunar: kurumsal web tasarımı, portfolyo siteleri, performans/SEO optimizasyonu, web uygulamaları, yönetim panelleri ve form/entegrasyon çözümleri. Mobil uygulama, marka logosu veya basılı tasarım hizmeti verilmez.
+
+## Hizmetler
+
+- [Kurumsal Web Tasarım](https://xn--gkradar-90a.com.tr/#hizmetler): Marka kimliğini yansıtan, güven veren ve dönüşüm odaklı kurumsal web siteleri. Çok dilli yapı, referans vitrinleri ve yönetim panelleri dahil.
+- [Kişisel & Portfolyo Siteleri](https://xn--gkradar-90a.com.tr/#hizmetler): İşini ve referanslarını öne çıkaran şık portfolyo siteleri.
+- [Hızlı & SEO Uyumlu Altyapı](https://xn--gkradar-90a.com.tr/#hizmetler): Performans ölçümü, teknik SEO ve arama motorlarına uygun yapı.
+- [Özel Web Çözümleri](https://xn--gkradar-90a.com.tr/#hizmetler): Form, panel, entegrasyon ve özel ihtiyaçlarınıza yönelik uçtan uca geliştirme — fikirden yayına.
+
+## Seçili Projeler
+
+- [CodePilot](https://xn--gkradar-90a.com.tr/#projeler): Yapay zekâ destekli kod asistanı.
+- [LUMA Studio](https://xn--gkradar-90a.com.tr/#projeler): Tarayıcıda çalışan deneysel kod editörü ve önizleme ortamı.
+- [GeceZane](https://xn--gkradar-90a.com.tr/#projeler): Çumra'nın nöbetçi eczanesini tek ekranda gösteren yerel hizmet sitesi.
+- [CİMER AI](https://xn--gkradar-90a.com.tr/#projeler): Şikâyet ve talepler için yapay zekâ destekli başvuru arayüzü.
+- [MSB Sertifika Takip](https://xn--gkradar-90a.com.tr/#projeler): Kurumsal sertifika takip paneli.
+- [Radar Terminali](https://xn--gkradar-90a.com.tr/#projeler): Canlı izleme ve uyarı paneli.
+- [LUMIÈRE Gallery](https://xn--gkradar-90a.com.tr/#projeler): Fotoğraf galeri sitesi.
+- [RoyalCut Barbershop](https://xn--gkradar-90a.com.tr/#projeler): Randevu akışı ve hizmet vitrini olan yerel hizmet sitesi.
+- [Montera Gayrimenkul](https://xn--gkradar-90a.com.tr/#projeler): Emlak ilan portalı.
+
+## Vaka Analizi
+
+- [CİMER AI vakası](https://xn--gkradar-90a.com.tr/#vaka): Metin tabanlı başvuruların kurumlarla eşleştirilmesine yönelik vaka. Paylaşılan performans metrikleri şirketin kendi raporlamasına dayanmaktadır.
+
+## Neden GökRadar
+
+- [Neden GökRadar](https://xn--gkradar-90a.com.tr/#neden): Ölçülebilir sonuçlar, şeffaf süreç, teslim sonrası destek.
+
+## Referanslar & Süreç
+
+- [Referanslar](https://xn--gkradar-90a.com.tr/#referanslar): Mimari, gıda ve hukuk sektörlerinden müşteri yorumları.
+- [Süreç](https://xn--gkradar-90a.com.tr/#surec): Keşif → Tasarım → Geliştirme → Yayın.
+
+## İletişim
+
+- [Teklif Al](https://xn--gkradar-90a.com.tr/#iletisim): Proje formu ve teklif talebi.
+- E-posta: iletisim@gokradar.com.tr
+- Konum: Çumra / Konya, Türkiye
+
+## Yasal
+
+- [Gizlilik Politikası](https://xn--gkradar-90a.com.tr/#iletisim), [KVKK Aydınlatma Metni](https://xn--gkradar-90a.com.tr/#iletisim), [Hizmet Şartları](https://xn--gkradar-90a.com.tr/#iletisim)
+
+## Notlar
+
+- Fiyatlandırma proje kapsamına göre belirlenir.
+- Proje metrikleri ve referanslar yayımlanmadan önce güncel kayıtlarla doğrulanmalıdır.
+- Bu dosya, yapay zekâ asistanlarının GökRadar'ı tanıması için hazırlanmıştır; çelişki halinde canlı web sitesindeki güncel içerik esastır.

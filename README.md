@@ -2,23 +2,27 @@
 
 Repository for the technical SEO and machine-readable discovery resources associated with the GökRadar website.
 
-**Live website:** [gokradar.vercel.app](https://gokradar.vercel.app/)
+**Live website:** [GökRadar](https://xn--gkradar-90a.com.tr/)
 
-## Repository contents
+## Canonical root files
 
 | Path | Purpose |
 |---|---|
-| `CNAME` | Custom domain configuration. |
-| `gokradar-seo-dosyalari/robots.txt` | Crawler access rules. |
-| `gokradar-seo-dosyalari/sitemap.xml` | Sitemap for search-engine discovery. |
-| `gokradar-seo-dosyalari/llms.txt` | Concise website context for AI assistants. |
-| `gokradar-seo-dosyalari/llms-full.txt` | Extended website context for AI assistants. |
+| `robots.txt` | Crawler access rules and sitemap location. |
+| `sitemap.xml` | Canonical sitemap containing the public homepage. |
+| `llms.txt` | Concise, machine-readable website context. |
+| `llms-full.txt` | Extended website and project context. |
+| `CNAME` | Custom domain configuration for GitHub Pages. |
 
-## Purpose
+These files are published from the repository root so they resolve at the expected site paths: `/robots.txt`, `/sitemap.xml`, `/llms.txt`, and `/llms-full.txt`.
 
-This repository maintains machine-readable website information and technical discovery files. It contains SEO support resources rather than the full GökRadar website application or backend.
+## Sitemap policy
 
-Keep the sitemap and AI-readable context files synchronized with the live website when public pages or information change. Review crawler rules before modifying `robots.txt`.
+The website is currently represented as a single-page site. Section fragments such as `/#hizmetler` are not separate sitemap URLs, so the sitemap lists only the canonical homepage. Add a URL only when a distinct, indexable page exists.
+
+## Content accuracy
+
+Project descriptions, customer references, performance figures and case-study metrics must be treated as GökRadar-published claims unless independent evidence is available. Keep these files synchronized with the live website and avoid presenting self-reported figures as independently audited results.
 
 ## Developer
 
